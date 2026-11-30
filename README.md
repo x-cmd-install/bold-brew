@@ -48,12 +48,12 @@ Total: **10,286** lines of code across **56** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-02 | 3 | 16 | 1 | 5 | 7 | 36 |
-| 360d | 2025-12-04 | 5 | 21 | 4 | 10 | 9 | 61 |
-| last720d | 2024-12-09 | 20 | 47 | 4 | 22 | 10 | 164 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-03 | 3 | 16 | 1 | 5 | 7 | 36 |
+| 360d | 2025-12-05 | 5 | 21 | 4 | 10 | 9 | 61 |
+| last720d | 2024-12-10 | 20 | 47 | 4 | 22 | 10 | 164 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for bold-brew lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:03:31Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:13:16Z._
