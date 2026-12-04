@@ -38,22 +38,22 @@ Total: **10,286** lines of code across **56** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 451 · **Forks**: 18 · **Open issues**: 32 · **Contributors**: 11
+- **Stars**: 451 · **Forks**: 18 · **Open issues**: 33 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 47 · **Open PRs**: 4 · **Closed issues**: 22 · **Open issues**: 10 · **Commits**: 164
+- **Releases**: 20 · **Merged PRs**: 47 · **Open PRs**: 4 · **Closed issues**: 22 · **Open issues**: 11 · **Commits**: 164
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-05 | 3 | 16 | 1 | 5 | 7 | 36 |
-| 360d | 2025-12-07 | 5 | 21 | 4 | 10 | 9 | 61 |
-| last720d | 2024-12-12 | 20 | 47 | 4 | 22 | 10 | 164 |
+| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-05 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last180d | 2026-06-07 | 3 | 16 | 1 | 5 | 8 | 36 |
+| 360d | 2025-12-09 | 5 | 21 | 4 | 10 | 10 | 61 |
+| last720d | 2024-12-14 | 20 | 47 | 4 | 22 | 11 | 164 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for bold-brew lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:52:18Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:04:48Z._
