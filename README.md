@@ -14,14 +14,14 @@ x install bold-brew
 
 ## Code insight
 
-Total: **10,690** lines of code across **62** files in the top 5 languages.
+Total: **12,042** lines of code across **76** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 4,986 | 440 | 824 | 45 |
+| Go | 6,296 | 611 | 1,008 | 57 |
 | Html | 3,135 | 142 | 470 | 12 |
 | Css | 1,356 | 19 | 240 | 1 |
-| Json | 670 | 0 | 0 | 3 |
+| Json | 712 | 0 | 0 | 5 |
 | JavaScript | 223 | 19 | 30 | 1 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **10,690** lines of code across **62** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.3.3` (2026-12-16)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 452 · **Forks**: 19 · **Open issues**: 42 · **Contributors**: 12
+- **Stars**: 452 · **Forks**: 19 · **Open issues**: 44 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 54 · **Open PRs**: 10 · **Closed issues**: 26 · **Open issues**: 16 · **Commits**: 171
+- **Releases**: 21 · **Merged PRs**: 69 · **Open PRs**: 8 · **Closed issues**: 37 · **Open issues**: 7 · **Commits**: 186
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 5 | 8 | 3 | 7 | 7 |
-| last60d | 2026-10-18 | 1 | 5 | 9 | 3 | 7 | 7 |
-| 90d | 2026-09-18 | 1 | 5 | 9 | 3 | 7 | 7 |
-| last180d | 2026-06-20 | 4 | 21 | 9 | 7 | 13 | 43 |
-| 360d | 2025-12-22 | 6 | 28 | 10 | 14 | 15 | 68 |
-| last720d | 2024-12-27 | 21 | 54 | 10 | 26 | 16 | 171 |
+| 30d | 2026-11-18 | 1 | 18 | 8 | 9 | 3 | 22 |
+| last60d | 2026-10-19 | 1 | 19 | 8 | 9 | 3 | 22 |
+| 90d | 2026-09-19 | 1 | 19 | 8 | 9 | 3 | 22 |
+| last180d | 2026-06-21 | 4 | 35 | 8 | 17 | 5 | 58 |
+| 360d | 2025-12-23 | 6 | 43 | 8 | 24 | 7 | 83 |
+| last720d | 2024-12-28 | 21 | 69 | 8 | 37 | 7 | 186 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for bold-brew lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:04:09Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:21:50Z._
