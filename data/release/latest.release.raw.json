@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3501799,
       "digest": "sha256:3371619b4cccb5bdea8911b04ffdab4d789916bc06ef2f2f9f66d6d47a90b2d1",
-      "download_count": 1,
+      "download_count": 7,
       "created_at": "2026-12-19T01:25:46Z",
       "updated_at": "2026-12-19T01:25:47Z",
       "browser_download_url": "https://github.com/Valkyrie00/bold-brew/releases/download/v2.4.0/bbrew_2.4.0_linux_amd64.tar.gz"
