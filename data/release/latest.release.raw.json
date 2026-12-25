@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3530800,
       "digest": "sha256:8a7aa6965f026a7e9c2bda151b7c6f68c76dc80494cbea3fb7ed149fb37c309c",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-19T01:25:46Z",
       "updated_at": "2026-12-19T01:25:47Z",
       "browser_download_url": "https://github.com/Valkyrie00/bold-brew/releases/download/v2.4.0/bbrew_2.4.0_darwin_amd64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3271658,
       "digest": "sha256:b0ebc79a77f611cf979bda313173e96fa7cab33d88f70ab5579e1b7f37fcdf01",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-19T01:25:46Z",
       "updated_at": "2026-12-19T01:25:47Z",
       "browser_download_url": "https://github.com/Valkyrie00/bold-brew/releases/download/v2.4.0/bbrew_2.4.0_darwin_arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3501799,
       "digest": "sha256:3371619b4cccb5bdea8911b04ffdab4d789916bc06ef2f2f9f66d6d47a90b2d1",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-12-19T01:25:46Z",
       "updated_at": "2026-12-19T01:25:47Z",
       "browser_download_url": "https://github.com/Valkyrie00/bold-brew/releases/download/v2.4.0/bbrew_2.4.0_linux_amd64.tar.gz"
